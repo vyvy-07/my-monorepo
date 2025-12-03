@@ -1,0 +1,19 @@
+{
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:app1": "npm --workspace=apps/app1 run dev",
+    "dev:app2": "npm --workspace=apps/app2 run dev",
+    "dev:app3": "npm --workspace=apps/app3 run dev",
+    "dev:app4": "npm --workspace=apps/app4 run dev",
+    "dev:app5": "npm --workspace=apps/app5 run dev",
+    "dev:all": "concurrently \"npm run dev:app1\" \"npm run dev:app2\" \"npm run dev:app3\" \"npm run dev:app4\" \"npm run dev:app5\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "cross-env": "^7.0.3"
+  }
+}
